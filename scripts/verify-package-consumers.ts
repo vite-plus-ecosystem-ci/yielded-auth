@@ -55,7 +55,7 @@ const checkReusableBuild = Effect.fn("packageConsumers.reusableBuild")(function*
           path.relative(directory, file).replaceAll("\\", "/") ===
             "dist/_virtual/_rolldown/runtime.mjs" &&
           createHash("sha256").update(code).digest("hex") ===
-            "00cf7268c9e09f1f83eed8260d1f7c0f9d18674a27be59b7c439b2307e0aca4c"
+            "079f9f3c36aa5189e9743a2717490376c36474fcfd07a025e97a9d7881d655f6"
         )
           continue;
 
