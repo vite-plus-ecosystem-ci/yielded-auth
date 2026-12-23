@@ -46,6 +46,8 @@
     "alchemy": "catalog:",
     "effect": "catalog:",
     "esbuild": "catalog:",
+    "oxfmt": "0.84.0",
+    "oxlint": "1.99.0",
     "react": "catalog:",
     "react-dom": "catalog:",
     "typescript": "catalog:",
